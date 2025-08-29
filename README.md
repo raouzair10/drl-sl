@@ -1,4 +1,4 @@
-# Pacman Deep Reinforcement Learning with Supervised Learning
+# Pacman DRL-SL
 
 This repository implements a Deep Reinforcement Learning (DRL) agent for playing Pacman using Policy Gradient methods, with an additional feature for human-in-the-loop training through advice giving.
 
@@ -52,8 +52,8 @@ pacmanDRL-SL/
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
-   cd pacmanDRL-SL
+   git clone https://github.com/raouzair10/drl-sl.git
+   cd drl-sl
    ```
 
 2. **Create virtual environment**:
